@@ -1,0 +1,30 @@
+# The Meridian: Painting
+
+A museum of painting to walk through in the browser: 1,301 real pictures from seven centuries, in 30 rooms around a great hall, with labels in English, Japanese and Chinese.
+
+**Visit: https://chrisouta.github.io/meridian_painting/**
+
+From the gold grounds of Tuscany before 1300 to Kandinsky, Malevich and the painters of 1930, by way of Florence, Venice, the Netherlands, Spain, Versailles, Britain, the Impressionists and early America. Every picture hangs at its true size. It is a sister of [The Meridian](https://chrisouta.github.io/meridian_museum/), the general museum.
+
+## Walking
+
+| | |
+|---|---|
+| Move | W A S D or the arrow keys; on a touchscreen, the stick at the lower left |
+| Look | drag, or press F for mouse look |
+| Step up to a work | click it |
+| Plan, tours, catalogue | the buttons at the top right |
+
+## Sources and their licences
+
+| Part | Licence |
+|---|---|
+| Pictures of the National Gallery of Art, Washington | CC0 / open access |
+| Pictures of the Cleveland Museum of Art | CC0 / open access |
+| Pictures of the Art Institute of Chicago, by way of Wikimedia Commons | CC0 |
+| About 55 paintings kept in other museums, photographs from Wikimedia Commons | public domain; two of them CC0 |
+| Fonts | SIL Open Font License |
+| three.js | MIT |
+
+The source of every picture is named in the museum itself, under each work and in the credits.
+The museums named here were not involved in making this site.
