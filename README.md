@@ -1,6 +1,6 @@
 # The Meridian: Painting
 
-A museum of painting to walk through in the browser: 1,324 real pictures from seven centuries, in 30 rooms around a great hall, with labels in English, Japanese and Chinese.
+A museum of painting to walk through in the browser: 1,323 real pictures from seven centuries, in 30 rooms around a great hall, with labels in English, Japanese and Chinese.
 
 **Visit: https://chrisouta.github.io/meridian_painting/**
 
@@ -23,7 +23,7 @@ From the gold grounds of Tuscany before 1300 to Kandinsky, Malevich and the pain
 | Pictures of the Cleveland Museum of Art | CC0 / open access |
 | Pictures of the Art Institute of Chicago, by way of Wikimedia Commons | CC0 |
 | Pictures of The Metropolitan Museum of Art | CC0 |
-| 75 paintings kept in other museums and churches, photographs from Wikimedia Commons | public domain |
+| 74 paintings kept in other museums and churches, photographs from Wikimedia Commons | public domain |
 | Fonts | SIL Open Font License |
 | three.js | MIT |
 
