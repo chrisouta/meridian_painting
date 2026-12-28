@@ -4,6 +4,8 @@ A museum of painting to walk through in the browser: 1,323 real pictures from se
 
 **Visit: https://chrisouta.github.io/meridian_painting/**
 
+It is one of fourteen museums in the gardens round a lake. The gate at the end of its garden leads out into [the valley](https://chrisouta.github.io/meridian_museum/), and from there to all the others.
+
 From the gold grounds of Tuscany before 1300 to Kandinsky, Malevich and the painters of 1930, by way of Florence, Venice, the Netherlands, Spain, Versailles, Britain, the Impressionists and early America. Every picture hangs at its true size. It is one of the sister houses of [The Meridian](https://chrisouta.github.io/meridian_museum/), and every work has its place in only one of them.
 
 ## Walking
@@ -13,7 +15,7 @@ From the gold grounds of Tuscany before 1300 to Kandinsky, Malevich and the pain
 | Move | W A S D or the arrow keys; on a touchscreen, the stick at the lower left |
 | Look | drag, or press F for mouse look |
 | Step up to a work | click it |
-| Plan, tours, catalogue | the buttons at the top right |
+| Map, tours, catalogue, evening | the buttons at the top right |
 
 ## Sources and their licences
 
